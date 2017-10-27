@@ -9,8 +9,9 @@
 | [June 2017](https://github.com/forcedotcom/ServiceSDK-iOS/releases/tag/208.0) 6/8 | 208.0 | 2.2.0 | 1.4.0 | 1.3.0 | 3.4.0 | 1.4.0 | 2.10.2 | 5.1 |
 | [Feb 2017](https://github.com/forcedotcom/ServiceSDK-iOS/releases/tag/206.0) 2/9 | 206.0 | 2.1.0 | 1.3.0 | 1.2.0 | 3.3.0 | 1.3.0 | 2.9.2 | 5.0.1 |
 
-* KB = Knowledge feature
-* Case = Case Management feature
-* Chat = Live Agent Chat feature
-* SOS = SOS feature
-* Core = ServiceCore component that is used by all Snap-ins SDK features
+* SDK = Snap-ins SDK version number
+* KB = Knowledge feature version number
+* Case = Case Management feature version number
+* Chat = Live Agent Chat feature version number
+* SOS = SOS feature version number
+* Core = ServiceCore component version number that is used by all Snap-ins SDK features
