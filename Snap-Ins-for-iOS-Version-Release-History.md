@@ -14,4 +14,4 @@
 * Case = Case Management feature version number
 * Chat = Live Agent Chat feature version number
 * SOS = SOS feature version number
-* Core = ServiceCore component version number that is used by all Snap-ins SDK features
+* Core = ServiceCore component (that is used by all Snap-ins SDK features)
