@@ -1,71 +1,9 @@
-## October 2017 Release
-
-* Release Date: **10/25/2017**
-* Product Version: **210.0**
-* [Release Notes](https://github.com/forcedotcom/ServiceSDK-iOS/releases/tag/210.0)
-
-### Components
-
-* Knowledge Version: **2.3.0**
-* Case Management Version: **1.5.0**
-* Live Agent Chat Version: **1.4.0**
-* SOS Version: **3.6.0**
-* ServiceCore Version: **2.0.0**
-
-### Dependencies
-* Salesforce Mobile SDK Version: **5.3**
-* TokBox Version: **2.12.0**
-
-## September 2017 Release 3
-
-* Release Date: **10/04/2017**
-* Product Version: **208.6**
-* [Release Notes](https://github.com/forcedotcom/ServiceSDK-iOS/releases/tag/208.6)
-
-### Components
-
-* Knowledge Version: **2.2.0**
-* Case Management Version: **1.4.1**
-* Live Agent Chat Version: **1.3.4**
-* SOS Version: **3.5.0**
-* ServiceCore Version: **1.4.0**
-
-### Dependencies
-* Salesforce Mobile SDK Version: **5.1**
-* TokBox Version: **2.10.2**
-
-## September 2017 Release 2
-
-* Release Date: **10/02/2017**
-* Product Version: **208.5**
-* [Release Notes](https://github.com/forcedotcom/ServiceSDK-iOS/releases/tag/208.5)
-
-### Components
-
-* Knowledge Version: **2.2.0**
-* Case Management Version: **1.4.1**
-* Live Agent Chat Version: **1.3.3**
-* SOS Version: **3.5.0**
-* ServiceCore Version: **1.4.0**
-
-### Dependencies
-* Salesforce Mobile SDK Version: **5.1**
-* TokBox Version: **2.10.2**
-
-## September 2017 Release 1
-
-* Release Date: **09/05/2017**
-* Product Version: **208.3**
-* [Release Notes](https://github.com/forcedotcom/ServiceSDK-iOS/releases/tag/208.3)
-
-### Components
-
-* Knowledge Version: **2.2.0**
-* Case Management Version: **1.4.1**
-* Live Agent Chat Version: **1.3.2**
-* SOS Version: **3.5.0**
-* ServiceCore Version: **1.4.0**
-
-### Dependencies
-* Salesforce Mobile SDK Version: **5.1**
-* TokBox Version: **2.10.2**
+| Release  | Date     | SDK   | Knowledge | Cases | Chat  | SOS   | ServiceCore | [TokBox](https://tokbox.com/platform) | [Mobile SDK](https://developer.salesforce.com/docs/atlas.en-us.noversion.mobile_sdk.meta/mobile_sdk/intro.htm) |
+| -------- | -------- | ----- | --------- | ----- | ----- | ----- | ------------| ------ | ------------- | 
+| [Oct 2017](https://github.com/forcedotcom/ServiceSDK-iOS/releases/tag/210.0) | 10/25/17 | 210.0 | 2.3.0 | 1.5.0 | 1.4.0 | 3.6.0 | 2.0.0 | 2.12.0 | 5.3 |
+| [Sept 2017 r3](https://github.com/forcedotcom/ServiceSDK-iOS/releases/tag/208.6) | 10/4/17 | 208.6 | 2.2.0 | 1.4.1 | 1.3.4 | 3.5.0 | 1.4.0 | 2.10.0 | 5.1 |
+| [Sept 2017 r2](https://github.com/forcedotcom/ServiceSDK-iOS/releases/tag/208.5) | 10/2/17 | 208.5 | 2.2.0 | 1.4.1 | 1.3.3 | 3.5.0 | 1.4.0 | 2.10.0 | 5.1 |
+| [Sept 2017](https://github.com/forcedotcom/ServiceSDK-iOS/releases/tag/208.3) | 9/5/17 | 208.3 | 2.2.0 | 1.4.1 | 1.3.2 | 3.5.0 | 1.4.0 | 2.10.0 | 5.1 |
+| [Aug 2017](https://github.com/forcedotcom/ServiceSDK-iOS/releases/tag/208.2) | 8/15/17 | 208.2 | 2.2.0 | 1.4.0 | 1.3.1 | 3.5.0 | 1.4.0 | 2.10.0 | 5.1 |
+| [July 2017](https://github.com/forcedotcom/ServiceSDK-iOS/releases/tag/208.1) | 7/26/17 | 208.1 | 2.2.0 | 1.4.0 | 1.3.1 | 3.4.0 | 1.4.0 | 2.10.0 | 5.1 |
+| [June 2017](https://github.com/forcedotcom/ServiceSDK-iOS/releases/tag/208.0) | 6/8/17 | 208.0 | 2.2.0 | 1.4.0 | 1.3.0 | 3.4.0 | 1.4.0 | 2.10.0 | 5.1 |
