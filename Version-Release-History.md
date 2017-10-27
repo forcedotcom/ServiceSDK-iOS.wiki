@@ -1,4 +1,4 @@
-| Release  | SDK   | Knowledge | Case | Chat  | SOS   | Core | [TokBox SDK](https://tokbox.com/platform) | [Mobile SDK](https://developer.salesforce.com/docs/atlas.en-us.noversion.mobile_sdk.meta/mobile_sdk/intro.htm) |
+| Release  | SDK   | KB | Case | Chat  | SOS   | Core | [TokBox SDK](https://tokbox.com/platform) | [Mobile SDK](https://developer.salesforce.com/docs/atlas.en-us.noversion.mobile_sdk.meta/mobile_sdk/intro.htm) |
 | -------- | ----- | --------- | ----- | ----- | ----- | ------------| ------ | ------------- | 
 | [Oct 2017](https://github.com/forcedotcom/ServiceSDK-iOS/releases/tag/210.0) 10/25 | 210.0 | 2.3.0 | 1.5.0 | 1.4.0 | 3.6.0 | 2.0.0 | 2.12.0 | 5.3 |
 | [Sept 2017 r3](https://github.com/forcedotcom/ServiceSDK-iOS/releases/tag/208.6) 10/4 | 208.6 | 2.2.0 | 1.4.1 | 1.3.4 | 3.5.0 | 1.4.0 | 2.10.2 | 5.1 |
