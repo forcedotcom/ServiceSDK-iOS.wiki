@@ -1,1 +1,1 @@
-Welcome to the ServiceSDK-iOS wiki!
+Welcome to the Snap-ins SDK for iOS wiki!
