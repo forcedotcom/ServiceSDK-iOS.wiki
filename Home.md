@@ -1,5 +1,3 @@
-# Snap-Ins SDK for iOS Wiki
-
 Welcome to the Snap-ins SDK for iOS wiki! Use the sidebar to navigate this wiki.
 
 ## Other Links
