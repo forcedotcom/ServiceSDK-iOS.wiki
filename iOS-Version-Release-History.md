@@ -2,16 +2,16 @@ Version release history for Snap-ins for iOS:
 
 | Release  | SDK   | KB | Case | Chat  | SOS   | Core | [TokBox SDK](https://tokbox.com/platform) | [Mobile SDK](https://developer.salesforce.com/docs/atlas.en-us.noversion.mobile_sdk.meta/mobile_sdk/intro.htm) |
 | -------- | ----- | --------- | ----- | ----- | ----- | ------------| ------ | ------------- | 
-| [Dec 2017](https://github.com/forcedotcom/ServiceSDK-iOS/releases/tag/210.2) (12/18) | 210.2 | 2.3.2 | 1.5.2 | 1.4.2 | 3.6.2 | 2.0.2 | 2.12.0 | 5.3 |
-| [Nov 2017](https://github.com/forcedotcom/ServiceSDK-iOS/releases/tag/210.1) (11/15) | 210.1 | 2.3.1 | 1.5.1 | 1.4.1 | 3.6.1 | 2.0.1 | 2.12.0 | 5.3 |
-| [Oct 2017](https://github.com/forcedotcom/ServiceSDK-iOS/releases/tag/210.0) (10/25) | 210.0 | 2.3.0 | 1.5.0 | 1.4.0 | 3.6.0 | 2.0.0 | 2.12.0 | 5.3 |
-| [Sept 2017 r3](https://github.com/forcedotcom/ServiceSDK-iOS/releases/tag/208.6) (10/4) | 208.6 | 2.2.0 | 1.4.1 | 1.3.4 | 3.5.0 | 1.4.0 | 2.10.2 | 5.1 |
-| [Sept 2017 r2](https://github.com/forcedotcom/ServiceSDK-iOS/releases/tag/208.5) (10/2) | 208.5 | 2.2.0 | 1.4.1 | 1.3.3 | 3.5.0 | 1.4.0 | 2.10.2 | 5.1 |
-| [Sept 2017](https://github.com/forcedotcom/ServiceSDK-iOS/releases/tag/208.3) (9/5) | 208.3 | 2.2.0 | 1.4.1 | 1.3.2 | 3.5.0 | 1.4.0 | 2.10.2 | 5.1 |
-| [Aug 2017](https://github.com/forcedotcom/ServiceSDK-iOS/releases/tag/208.2) (8/15) | 208.2 | 2.2.0 | 1.4.0 | 1.3.1 | 3.5.0 | 1.4.0 | 2.10.2 | 5.1 |
-| [July 2017](https://github.com/forcedotcom/ServiceSDK-iOS/releases/tag/208.1) (7/26) | 208.1 | 2.2.0 | 1.4.0 | 1.3.1 | 3.4.0 | 1.4.0 | 2.10.2 | 5.1 |
-| [June 2017](https://github.com/forcedotcom/ServiceSDK-iOS/releases/tag/208.0) (6/8) | 208.0 | 2.2.0 | 1.4.0 | 1.3.0 | 3.4.0 | 1.4.0 | 2.10.2 | 5.1 |
-| [Feb 2017](https://github.com/forcedotcom/ServiceSDK-iOS/releases/tag/206.0) (2/9) | 206.0 | 2.1.0 | 1.3.0 | 1.2.0 | 3.3.0 | 1.3.0 | 2.9.2 | 5.0.1 |
+| [Dec 2017](https://github.com/forcedotcom/ServiceSDK-iOS/releases/tag/210.2) (12/18) | 210.2 ([Docs](https://resources.docs.salesforce.com/servicesdk/210/0/en-us/pdf/service_sdk_ios.pdf)) | 2.3.2 | 1.5.2 | 1.4.2 | 3.6.2 | 2.0.2 | 2.12.0 | 5.3 |
+| [Nov 2017](https://github.com/forcedotcom/ServiceSDK-iOS/releases/tag/210.1) (11/15) | 210.1 ([Docs](https://resources.docs.salesforce.com/servicesdk/210/0/en-us/pdf/service_sdk_ios.pdf)) | 2.3.1 | 1.5.1 | 1.4.1 | 3.6.1 | 2.0.1 | 2.12.0 | 5.3 |
+| [Oct 2017](https://github.com/forcedotcom/ServiceSDK-iOS/releases/tag/210.0) (10/25) | 210.0 ([Docs](https://resources.docs.salesforce.com/servicesdk/210/0/en-us/pdf/service_sdk_ios.pdf)) | 2.3.0 | 1.5.0 | 1.4.0 | 3.6.0 | 2.0.0 | 2.12.0 | 5.3 |
+| [Sept 2017 r3](https://github.com/forcedotcom/ServiceSDK-iOS/releases/tag/208.6) (10/4) | 208.6 ([Docs](https://resources.docs.salesforce.com/servicesdk/208/0/en-us/pdf/service_sdk_ios.pdf)) | 2.2.0 | 1.4.1 | 1.3.4 | 3.5.0 | 1.4.0 | 2.10.2 | 5.1 |
+| [Sept 2017 r2](https://github.com/forcedotcom/ServiceSDK-iOS/releases/tag/208.5) (10/2) | 208.5 ([Docs](https://resources.docs.salesforce.com/servicesdk/208/0/en-us/pdf/service_sdk_ios.pdf)) | 2.2.0 | 1.4.1 | 1.3.3 | 3.5.0 | 1.4.0 | 2.10.2 | 5.1 |
+| [Sept 2017](https://github.com/forcedotcom/ServiceSDK-iOS/releases/tag/208.3) (9/5) | 208.3 ([Docs](https://resources.docs.salesforce.com/servicesdk/208/0/en-us/pdf/service_sdk_ios.pdf)) | 2.2.0 | 1.4.1 | 1.3.2 | 3.5.0 | 1.4.0 | 2.10.2 | 5.1 |
+| [Aug 2017](https://github.com/forcedotcom/ServiceSDK-iOS/releases/tag/208.2) (8/15) | 208.2 ([Docs](https://resources.docs.salesforce.com/servicesdk/208/0/en-us/pdf/service_sdk_ios.pdf)) | 2.2.0 | 1.4.0 | 1.3.1 | 3.5.0 | 1.4.0 | 2.10.2 | 5.1 |
+| [July 2017](https://github.com/forcedotcom/ServiceSDK-iOS/releases/tag/208.1) (7/26) | 208.1 ([Docs](https://resources.docs.salesforce.com/servicesdk/208/0/en-us/pdf/service_sdk_ios.pdf)) | 2.2.0 | 1.4.0 | 1.3.1 | 3.4.0 | 1.4.0 | 2.10.2 | 5.1 |
+| [June 2017](https://github.com/forcedotcom/ServiceSDK-iOS/releases/tag/208.0) (6/8) | 208.0 ([Docs](https://resources.docs.salesforce.com/servicesdk/208/0/en-us/pdf/service_sdk_ios.pdf)) | 2.2.0 | 1.4.0 | 1.3.0 | 3.4.0 | 1.4.0 | 2.10.2 | 5.1 |
+| [Feb 2017](https://github.com/forcedotcom/ServiceSDK-iOS/releases/tag/206.0) (2/9) | 206.0 ([Docs](https://resources.docs.salesforce.com/servicesdk/206/0/en-us/pdf/service_sdk_ios.pdf)) | 2.1.0 | 1.3.0 | 1.2.0 | 3.3.0 | 1.3.0 | 2.9.2 | 5.0.1 |
 
 * SDK = Snap-ins SDK version number
 * KB = Knowledge feature version number
