@@ -1,8 +1,4 @@
-## Latest SDK Version
-
-`216.0.0`
-
-For more details, check out the [release notes](https://github.com/forcedotcom/ServiceSDK-iOS/releases).
+Latest SDK version number: `216.0.0`. For more details, check out the [release notes](https://github.com/forcedotcom/ServiceSDK-iOS/releases).
 
 ## Download the SDK
 
