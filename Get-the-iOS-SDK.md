@@ -1,4 +1,4 @@
-## Latest SDK version
+## Latest SDK Version
 
 `216.0.0`
 
