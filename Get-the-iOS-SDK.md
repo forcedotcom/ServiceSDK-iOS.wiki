@@ -1,3 +1,5 @@
+![Snap-ins banner](http://forcedotcom.github.io/ServiceSDK-iOS/images/SnapinsMobileBanner.png)
+
 Latest SDK version number: `216.0.0`. For more details, check out the [release notes](https://github.com/forcedotcom/ServiceSDK-iOS/releases).
 
 You can get the latest version of the SDK by downloading the SDK framework files or by using [CocoaPods](https://cocoapods.org/). Once you have the SDK, you can follow the [installation instructions](https://developer.salesforce.com/docs/atlas.en-us.noversion.service_sdk_ios.meta/service_sdk_ios/ios_sdk_install_overview.htm).
