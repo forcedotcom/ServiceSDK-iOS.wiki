@@ -2,6 +2,7 @@ Version release history for Snap-ins for iOS:
 
 | Release  | SDK   | KB | Case | Chat  | SOS   | Core | [TokBox SDK](https://tokbox.com/platform) | [Mobile SDK](https://developer.salesforce.com/docs/atlas.en-us.noversion.mobile_sdk.meta/mobile_sdk/intro.htm) |
 | -------- | ----- | --------- | ----- | ----- | ----- | ------------| ------ | ------------- | 
+| [Dec 2018](https://github.com/forcedotcom/ServiceSDK-iOS/releases/tag/216.0.1) (12/20) | 216.0.1 ([Docs](https://developer.salesforce.com/docs/atlas.en-us.service_sdk_ios.meta/service_sdk_ios/servicesdk_ios_dev_guide.htm)) | 3.3.0 | 2.0.5 | 2.0.1 | 3.8.0 | 4.0.0 | 2.14.0 | N/A |
 | [Oct 2018](https://github.com/forcedotcom/ServiceSDK-iOS/releases/tag/216.0.0) (10/17) | 216.0.0 ([Docs](https://developer.salesforce.com/docs/atlas.en-us.service_sdk_ios.meta/service_sdk_ios/servicesdk_ios_dev_guide.htm)) | 3.3.0 | 2.0.5 | 2.0.0 | 3.8.0 | 4.0.0 | 2.14.0 | N/A |
 | [Sept 2018](https://github.com/forcedotcom/ServiceSDK-iOS/releases/tag/214.0.4) (9/14) | 214.0.4 ([Docs](https://resources.docs.salesforce.com/servicesdk/214/0/en-us/pdf/service_sdk_ios.pdf)) | 3.2.1 | 2.0.4 | 1.6.2 | 3.7.3 | 3.1.3 | 2.14.0 | N/A |
 | [Aug 2018](https://github.com/forcedotcom/ServiceSDK-iOS/releases/tag/214.0.3) (8/29) | 214.0.3 ([Docs](https://resources.docs.salesforce.com/servicesdk/214/0/en-us/pdf/service_sdk_ios.pdf)) | 3.2.1 | 2.0.4 | 1.6.1 | 3.7.3 | 3.1.3 | 2.14.0 | N/A |
