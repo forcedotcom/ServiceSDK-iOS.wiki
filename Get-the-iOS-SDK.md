@@ -8,7 +8,7 @@ You can get the latest version of the SDK by downloading the SDK framework files
 
 ### 1. Download the SDK Manually
 
-- [Zip File](https://developer.salesforce.com/files/service_sdk_ios/216.0.1/ServiceSDK-216.0.1.zip) ([shasum](https://developer.salesforce.com/files/service_sdk_ios/216.0.1/ServiceSDK-216.0.1.zip.shasum))
+- [Zip File](https://developer.salesforce.com/files/service_sdk_ios/216.0.1/ServiceSDK-216.0.1.zip) ([shasum](https://developer.salesforce.com/files/service_sdk_ios/216.0.1/ServiceSDK-216.0.1.zip.shasum)) — version 216.0.1
 
 ### 2. Get the SDK Using CocoaPods
 
