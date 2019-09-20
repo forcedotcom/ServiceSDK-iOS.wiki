@@ -1,4 +1,6 @@
-If you’d like to take advantage of the dark mode support in iOS 13 when using the Service SDK, you can simply [customize the SDK colors](http://forcedotcom.github.io/ServiceSDK-iOS/releases/api/220.1/color-branding.html) using dynamic `UIColor` values. For example:
+If you’d like to take advantage of the dark mode support in iOS 13 when using the Service SDK, you can simply [customize the SDK colors](http://forcedotcom.github.io/ServiceSDK-iOS/releases/api/220.1/color-branding.html) using dynamic `UIColor` values.
+
+Here's an example in Swift:
 
 ```swift
 let lightColor = // your custom light color
@@ -23,6 +25,34 @@ var dynamicColor: UIColor {
         // For older versions, just return the standard color
         return lightColor
     }
+}
+```
+
+And in Objective-C:
+
+```objc
+UIColor *lightColor = // your custom light color;
+UIColor *darkColor = // your custom dark color;
+
+UIColor *dynamicColor = nil;
+if (@available(iOS 13.0, *)) {
+    dynamicColor = 
+      [UIColor colorWithDynamicProvider:^UIColor * _Nonnull(UITraitCollection * _Nonnull traitCollection) {
+        UIColor *resolvedColor = light;
+        switch (traitCollection.userInterfaceStyle) {
+            case UIUserInterfaceStyleDark: {
+                 resolvedColor = darkColor;
+                 break;
+             }
+             default: {
+                 resolvedColor = lightColor;
+                 break;
+             }
+         }
+         return resolvedColor;
+    }];
+} else {
+    dynamicColor = lightColor;
 }
 ```
 
