@@ -18,11 +18,11 @@ var dynamicColor: UIColor {
                 default:
                     return lightColor
                 }
-            }
-        } else {
-            // For older versions, just return the standard color
-            return lightColor
         }
+    } else {
+        // For older versions, just return the standard color
+        return lightColor
+    }
 }
 ```
 
