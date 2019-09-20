@@ -1,4 +1,4 @@
-If you’d like to take advantage of the dark mode support in iOS 13 when using the Service SDK, you can simply [customize the SDK colors](http://forcedotcom.github.io/ServiceSDK-iOS/releases/api/220.1/color-branding.html) using dynamic `UIColor` values.
+If you’d like to take advantage of the dark mode support in iOS 13 when using the Service SDK, you can simply [customize the SDK colors](http://forcedotcom.github.io/ServiceSDK-iOS/releases/api/220.1/color-branding.html) using updated `UIColor` objects that are capable of handling dark mode. This can be done using the asset catalog or programmatically. (To learn more, see Apple's documentation on [Supporting Dark Mode in Your Interface](https://developer.apple.com/documentation/appkit/supporting_dark_mode_in_your_interface).) The following information provides some guidance on how to programmatically create colors that will work with dark mode.
 
 Here's an example in Swift:
 
@@ -56,7 +56,7 @@ if (@available(iOS 13.0, *)) {
 }
 ```
 
-Pass this dynamic color object to the `SCAppearanceConfiguration` object just as you would any other color. For example:
+Then pass this dynamic color object to the `SCAppearanceConfiguration` object just as you would any other color. For example:
 
 ```swift
 // Create appearance configuration instance
