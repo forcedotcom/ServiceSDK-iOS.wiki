@@ -26,4 +26,16 @@ var dynamicColor: UIColor {
 }
 ```
 
-Pass this dynamic color object to the `SCAppearanceConfiguration` object just as you would any other color.
+Pass this dynamic color object to the `SCAppearanceConfiguration` object just as you would any other color. For example:
+
+```swift
+// Create appearance configuration instance
+let appearance = SCAppearanceConfiguration()
+
+// Customize color tokens using dynamic colors
+appearance.setColor(dynamicColor, forName: .brandPrimary)
+// ... customize other colors
+
+// Save configuration instance
+ServiceCloud.shared().appearanceConfiguration = appearance
+```
