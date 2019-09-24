@@ -23,8 +23,9 @@ var dynamicColor: UIColor {
                     return lightColor
                 }
         }
+
+    // For older versions, just return the standard color
     } else {
-        // For older versions, just return the standard color
         return lightColor
     }
 }
@@ -56,8 +57,9 @@ if (@available(iOS 13.0, *)) {
          }
          return resolvedColor;
     }];
+
+// For older versions, just return the standard color
 } else {
-    // For older versions, just return the standard color
     dynamicColor = lightColor;
 }
 ```
