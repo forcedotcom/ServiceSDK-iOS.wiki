@@ -37,6 +37,9 @@ UIColor *lightColor = // your custom light color;
 UIColor *darkColor = // your custom dark color;
 
 UIColor *dynamicColor = nil;
+
+// If you support earlier versions, then check
+// the version before providing dynamic colors…
 if (@available(iOS 13.0, *)) {
     dynamicColor = 
       [UIColor colorWithDynamicProvider:^UIColor * _Nonnull(UITraitCollection * _Nonnull traitCollection) {
@@ -54,6 +57,7 @@ if (@available(iOS 13.0, *)) {
          return resolvedColor;
     }];
 } else {
+    // For older versions, just return the standard color
     dynamicColor = lightColor;
 }
 ```
