@@ -1,6 +1,6 @@
 ![Snap-ins banner](http://forcedotcom.github.io/ServiceSDK-iOS/images/ServiceCloudMobileBanner.png)
 
-Latest SDK version number: `221.0.1`. For more details, check out the [release notes](https://github.com/forcedotcom/ServiceSDK-iOS/releases).
+Latest SDK version number: `222.0.1`. For more details, check out the [release notes](https://github.com/forcedotcom/ServiceSDK-iOS/releases).
 
 ## Download Options
 
