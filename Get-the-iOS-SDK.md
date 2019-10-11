@@ -8,9 +8,9 @@ You can get the latest version of the SDK by downloading the SDK framework files
 
 ### 1. Download the SDK Manually
 
-- [XCFramework Bundle Zip File](https://dfc-data-production.s3.amazonaws.com/files/service_sdk_ios/222.0.1/ServiceSDK-222.0.1.xcframework.zip)  — version `222.0.1`
-- [Standard Framework Zip File](https://dfc-data-production.s3.amazonaws.com/files/service_sdk_ios/222.0.1/ServiceSDK-222.0.1.zip)  — version `222.0.1`
-- [DMG File](https://dfc-data-production.s3.amazonaws.com/files/service_sdk_ios/222.0.1/ServiceSDK-222.0.1.dmg)  — version `222.0.1`
+- [XCFramework Bundle Zip File](https://dfc-data-production.s3.amazonaws.com/files/service_sdk_ios/222.0.1/ServiceSDK-222.0.1.xcframework.zip)
+- [Standard Framework Zip File](https://dfc-data-production.s3.amazonaws.com/files/service_sdk_ios/222.0.1/ServiceSDK-222.0.1.zip)
+- [DMG File](https://dfc-data-production.s3.amazonaws.com/files/service_sdk_ios/222.0.1/ServiceSDK-222.0.1.dmg)
 
 ### 2. Get the SDK Using CocoaPods
 
