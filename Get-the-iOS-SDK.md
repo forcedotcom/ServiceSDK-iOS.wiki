@@ -1,6 +1,6 @@
 ![Snap-ins banner](http://forcedotcom.github.io/ServiceSDK-iOS/images/ServiceCloudMobileBanner.png)
 
-Latest SDK version number: `222.0.2`. For more details, check out the [release notes](https://github.com/forcedotcom/ServiceSDK-iOS/releases).
+Latest SDK version number: `222.0.3`. For more details, check out the [release notes](https://github.com/forcedotcom/ServiceSDK-iOS/releases).
 
 ## Download Options
 
@@ -8,7 +8,7 @@ You can get the latest version of the SDK by downloading the SDK framework files
 
 ### 1. Download the SDK Manually
 
-- [Zip File](https://dfc-data-production.s3.amazonaws.com/files/service_sdk_ios/222.0.2/ServiceSDK-222.0.2.zip)
+- [Zip File](https://dfc-data-production.s3.amazonaws.com/files/service_sdk_ios/222.0.3/ServiceSDK-222.0.3.zip)
 
 ### 2. Get the SDK Using CocoaPods
 
