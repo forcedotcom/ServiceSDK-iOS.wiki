@@ -6,4 +6,4 @@ There are two aspects to when a chat session times out.
 
 You can fine-tune the [server timeout value](https://help.salesforce.com/articleView?id=live_agent_deployment_settings.htm&type=5) and the [client-side timeout warning message](https://developer.salesforce.com/docs/atlas.en-us.service_sdk_ios.meta/service_sdk_ios/localization.htm) for your use case, but in general, we suggest keeping the timeout value around two minutes for the best user experience.
 
-For more information about the Chat and the Service SDK, see the [Embedded Service SDK for iOS Developer Guide](https://developer.salesforce.com/docs/atlas.en-us.service_sdk_ios.meta/service_sdk_ios/servicesdk_ios_dev_guide.htm).
+For more information about Chat and the Service SDK, see the [Embedded Service SDK for iOS Developer Guide](https://developer.salesforce.com/docs/atlas.en-us.service_sdk_ios.meta/service_sdk_ios/servicesdk_ios_dev_guide.htm).
