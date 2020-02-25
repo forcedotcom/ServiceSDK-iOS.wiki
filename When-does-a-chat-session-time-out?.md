@@ -1,4 +1,4 @@
-There are two aspects to when a chat session times out.
+There are two aspects to when a chat session times out on iOS devices.
 
 1. **Server timeout**. Timeout is determined by a value in your deployment called “Idle Connection Timeout Duration”. This server-side value determines how long the session can be idle until it times out. Since this time is counted from the last heartbeat from the client, the actual timeout can be slightly longer than the specified value. The default server timeout value is 110 seconds. ([To customize this value](https://help.salesforce.com/articleView?id=live_agent_deployment_settings.htm&type=5), from Setup in your org, go to Deployments. For your deployment, check “Enable Custom Timeouts”. Adjust the value for “Idle Connection Timeout Duration”.)
 
