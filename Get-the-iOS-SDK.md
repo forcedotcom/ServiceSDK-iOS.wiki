@@ -10,6 +10,8 @@ You can get the latest version of the SDK by downloading the SDK framework files
 
 - [XCFramework Files](https://s3.amazonaws.com/salesforcesos.com/ios/servicesdk/224.0.2/XCFramework/ServiceSDK-224.0.2.xcframework.dmg)
 
+When using the XCFramework files, you'll still need to run the supplied  [`prepare-framework`](https://developer.salesforce.com/docs/atlas.en-us.noversion.service_sdk_ios.meta/service_sdk_ios/ios_prepare_for_appstore.htm) script to strip unneeded architectures from the library before submitting to the app store. The script can be found at this location: `$SRCROOT/ServiceCore.xcframework/ios-arm64_armv7/ServiceCore.framework/prepare-framework`.
+
 ### Option 2. Download the Standard Framework Files
 
 - [Standard Framework Files](https://dfc-data-production.s3.amazonaws.com/files/service_sdk_ios/224.0.2/ServiceSDK-224.0.2.zip)
