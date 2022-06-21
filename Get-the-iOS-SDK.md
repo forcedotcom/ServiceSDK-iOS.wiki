@@ -4,15 +4,17 @@ Latest SDK version number: `238.0.0`. For more details, check out the [release n
 
 ## Download Options
 
-You can get the latest version of the SDK by downloading the SDK framework files or by using [CocoaPods](https://cocoapods.org/).
+### Option 1. Use Swift Package Manager
 
-### Option 1. Download the XCFramework Files
+To add the frameworks using Swift Package Manager, add a package dependency to your app using the following public URL: `https://github.com/Salesforce-Async-Messaging/Swift-Package-ServiceChat`.
 
-- [XCFramework Files](https://dfc-data-production.s3.amazonaws.com/files/service_sdk_ios/238.0.0/ServiceSDK-238.0.0.zip)
+### Option 2. Download the XCFramework Files
+
+- [XCFramework Files](https://s3.amazonaws.com/salesforcesos.com/ios/servicesdk/238.0.0/ServiceSDK-238.0.0.zip)
 
 When using the XCFramework files, you'll still need to run the supplied  [`prepare-framework`](https://developer.salesforce.com/docs/atlas.en-us.noversion.service_sdk_ios.meta/service_sdk_ios/ios_prepare_for_appstore.htm) script to strip unneeded architectures from the library before submitting to the app store. The script can be found at this location: `$SRCROOT/ServiceCore.xcframework/ios-arm64/ServiceCore.framework/prepare-framework`.
 
-### Option 2. Get the SDK Using CocoaPods
+### Option 3. Get the SDK Using CocoaPods
 
 * [CocoaPods Install](https://developer.salesforce.com/docs/atlas.en-us.noversion.service_sdk_ios.meta/service_sdk_ios/ios_install_sdk_cocoapods.htm)
 
