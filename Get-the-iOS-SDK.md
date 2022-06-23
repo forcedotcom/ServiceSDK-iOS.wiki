@@ -6,7 +6,7 @@ Latest SDK version number: `238.0.0`. For more details, check out the [release n
 
 ### Option 1. Use Swift Package Manager
 
-To add the frameworks using Swift Package Manager, add a package dependency to your app using the following public URL: `https://github.com/Salesforce-Async-Messaging/Swift-Package-ServiceChat`.
+To add the frameworks for the Service Chat feature using Swift Package Manager, add a package dependency to your app using the following public URL: `https://github.com/Salesforce-Async-Messaging/Swift-Package-ServiceChat`.
 
 ### Option 2. Download the XCFramework Files
 
