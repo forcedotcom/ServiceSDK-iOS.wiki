@@ -2,7 +2,7 @@
 
 Latest SDK version number: `238.0.0`. For more details, check out the [release notes](https://github.com/forcedotcom/ServiceSDK-iOS/releases).
 
-## Download Options
+## SDK Installation Options
 
 ### Option 1. Use Swift Package Manager
 
